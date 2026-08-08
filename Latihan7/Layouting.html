@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Layouting</title>
+        <script src="tailwind/index.global.js"></script>
+        <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
+        <style type="text/tailwindcss">
+            .h1{
+                @apply font-bold mb-5 text-4xl;
+            }  
+            .h2{
+                @apply font-bold mb-2 text-3xl;
+            }
+            .h3{
+                @apply font-bold mb-2 text-2xl;
+            }
+            .listDisc{
+                @apply list-inside list-disc mb-2;
+            }  
+            .listCircle{
+                @apply list-inside list-[circle] ml-6;
+            }
+            .p{
+                @apply mb-2 text-justify;
+            }
+            .arena{
+                @apply border-2 border-dashed bg-indigo-100;
+            }
+        </style>
+    </head>
+    <body class="m-2">
+        <h1 class="h1">Layouting</h1>
+        <h2 class="h2">Container</h2>
+        <div class="container mx-auto">
+            <div class="border rounded-xl shadow-xl p-10">
+                <p class="p">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Magnam dolorem fuga a aliquam aperiam quos. Omnis voluptas architecto perspiciatis fugiat, exercitationem dicta quaerat reprehenderit ex autem. Suscipit nesciunt eveniet iure rerum obcaecati ipsam quia unde dolorem, expedita aspernatur alias dolores non tenetur tempora accusamus deserunt quo voluptate, illo commodi aut!</p>
+            </div>
+        </div>
+        <h2 class="h2">Float</h2>
+        <h3 class="h3 text-center">float-left</h3>
+        <div class="container mx-auto">
+            <div class="border rounded-xl shadow-xl p-10">
+                <img class="w-[250px] float-left mr-4" src="gmbr/hero.jpg" alt="hero.jpg">
+                <p class="p">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Magni perferendis dolores, omnis pariatur nam voluptates qui facere voluptate ipsum expedita corrupti saepe repellendus eius provident odio, sapiente totam quo! Necessitatibus, tenetur sequi! Qui ullam ut quia voluptatum. Cum commodi dicta quas, ipsa tempore magni odit, tenetur iusto itaque provident possimus culpa quae doloribus! Expedita ab eaque quia neque, debitis in, eum temporibus odio sapiente quasi amet atque, voluptate distinctio rerum obcaecati maiores id similique est ad facere unde. Laboriosam unde magni cum ipsa voluptate dolores, velit tempore excepturi enim, esse aperiam. Quo vitae nam nesciunt ab explicabo, illum quisquam odio architecto rem quidem aperiam quibusdam perspiciatis dicta ipsum in praesentium optio nobis distinctio officiis culpa accusantium ea amet expedita. Hic minus, vel maiores debitis quidem at et labore sunt quibusdam tempora ex praesentium doloremque placeat aut. Eligendi laborum quis minima magnam magni expedita quidem eos. Asperiores officia animi, reprehenderit rem beatae, debitis voluptatum officiis repellendus, nesciunt magni porro doloremque. Unde dolorem id distinctio assumenda ut consectetur esse mollitia ullam quo. Aut praesentium totam, id vero maiores dolores? Accusamus expedita itaque aliquid quaerat, iure voluptatibus quos aliquam illo, harum magnam deserunt consectetur nisi aut magni reprehenderit tenetur libero minima officiis.</p>
+                <div style="clear: both;"></div>
+            </div>
+        </div>
+        <h3 class="h3 text-center">float-right</h3>
+        <div class="container mx-auto">
+            <div class="border rounded-xl shadow-xl p-10">
+                <img class="w-[250px] float-right ml-4" src="gmbr/hero.jpg" alt="hero.jpg">
+                <p class="p">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Magni perferendis dolores, omnis pariatur nam voluptates qui facere voluptate ipsum expedita corrupti saepe repellendus eius provident odio, sapiente totam quo! Necessitatibus, tenetur sequi! Qui ullam ut quia voluptatum. Cum commodi dicta quas, ipsa tempore magni odit, tenetur iusto itaque provident possimus culpa quae doloribus! Expedita ab eaque quia neque, debitis in, eum temporibus odio sapiente quasi amet atque, voluptate distinctio rerum obcaecati maiores id similique est ad facere unde. Laboriosam unde magni cum ipsa voluptate dolores, velit tempore excepturi enim, esse aperiam. Quo vitae nam nesciunt ab explicabo, illum quisquam odio architecto rem quidem aperiam quibusdam perspiciatis dicta ipsum in praesentium optio nobis distinctio officiis culpa accusantium ea amet expedita. Hic minus, vel maiores debitis quidem at et labore sunt quibusdam tempora ex praesentium doloremque placeat aut. Eligendi laborum quis minima magnam magni expedita quidem eos. Asperiores officia animi, reprehenderit rem beatae, debitis voluptatum officiis repellendus, nesciunt magni porro doloremque. Unde dolorem id distinctio assumenda ut consectetur esse mollitia ullam quo. Aut praesentium totam, id vero maiores dolores? Accusamus expedita itaque aliquid quaerat, iure voluptatibus quos aliquam illo, harum magnam deserunt consectetur nisi aut magni reprehenderit tenetur libero minima officiis.</p>
+                <div style="clear: both;"></div>
+            </div>
+        </div>
+        <h2 class="h2">Position</h2>
+        <h3 class="h3 text-center">Relative & Absolute</h3><br>
+        <div class="container mx-auto" id="wadah">
+            <div class="border rounded-xl shadow-xl p-10 relative">
+                <div class="w-10 h-10 bg-pink-200 rounded-[100%] cursor-pointer flex absolute -top-5 left-1/2 -translate-x-1/2" id="tutup">
+                    <span class="m-auto">❌</span>
+                </div>
+                <img class="w-[250px] float-left mr-4" src="gmbr/hero.jpg" alt="hero.jpg">
+                <p class="p">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Magni perferendis dolores, omnis pariatur nam voluptates qui facere voluptate ipsum expedita corrupti saepe repellendus eius provident odio, sapiente totam quo! Necessitatibus, tenetur sequi! Qui ullam ut quia voluptatum. Cum commodi dicta quas, ipsa tempore magni odit, tenetur iusto itaque provident possimus culpa quae doloribus! Expedita ab eaque quia neque, debitis in, eum temporibus odio sapiente quasi amet atque, voluptate distinctio rerum obcaecati maiores id similique est ad facere unde. Laboriosam unde magni cum ipsa voluptate dolores, velit tempore excepturi enim, esse aperiam. Quo vitae nam nesciunt ab explicabo, illum quisquam odio architecto rem quidem aperiam quibusdam perspiciatis dicta ipsum in praesentium optio nobis distinctio officiis culpa accusantium ea amet expedita. Hic minus, vel maiores debitis quidem at et labore sunt quibusdam tempora ex praesentium doloremque placeat aut. Eligendi laborum quis minima magnam magni expedita quidem eos. Asperiores officia animi, reprehenderit rem beatae, debitis voluptatum officiis repellendus, nesciunt magni porro doloremque. Unde dolorem id distinctio assumenda ut consectetur esse mollitia ullam quo. Aut praesentium totam, id vero maiores dolores? Accusamus expedita itaque aliquid quaerat, iure voluptatibus quos aliquam illo, harum magnam deserunt consectetur nisi aut magni reprehenderit tenetur libero minima officiis.</p>
+                <div style="clear: both;"></div>
+            </div>
+        </div><br><br>
+        <div class="container mx-auto">
+            <div class="border rounded-xl shadow-xl p-10 relative">
+                <a href="#" class="w-10 h-10 bg-green-200 rounded-[100%] cursor-pointer flex absolute -top-5 left-1/2 -translate-x-1/2">
+                    <span class="m-auto">🔝</span>
+                </a>
+                <img class="w-[250px] float-left mr-4" src="gmbr/hero.jpg" alt="hero.jpg">
+                <p class="p">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Magni perferendis dolores, omnis pariatur nam voluptates qui facere voluptate ipsum expedita corrupti saepe repellendus eius provident odio, sapiente totam quo! Necessitatibus, tenetur sequi! Qui ullam ut quia voluptatum. Cum commodi dicta quas, ipsa tempore magni odit, tenetur iusto itaque provident possimus culpa quae doloribus! Expedita ab eaque quia neque, debitis in, eum temporibus odio sapiente quasi amet atque, voluptate distinctio rerum obcaecati maiores id similique est ad facere unde. Laboriosam unde magni cum ipsa voluptate dolores, velit tempore excepturi enim, esse aperiam. Quo vitae nam nesciunt ab explicabo, illum quisquam odio architecto rem quidem aperiam quibusdam perspiciatis dicta ipsum in praesentium optio nobis distinctio officiis culpa accusantium ea amet expedita. Hic minus, vel maiores debitis quidem at et labore sunt quibusdam tempora ex praesentium doloremque placeat aut. Eligendi laborum quis minima magnam magni expedita quidem eos. Asperiores officia animi, reprehenderit rem beatae, debitis voluptatum officiis repellendus, nesciunt magni porro doloremque. Unde dolorem id distinctio assumenda ut consectetur esse mollitia ullam quo. Aut praesentium totam, id vero maiores dolores? Accusamus expedita itaque aliquid quaerat, iure voluptatibus quos aliquam illo, harum magnam deserunt consectetur nisi aut magni reprehenderit tenetur libero minima officiis.</p>
+                <div style="clear: both;"></div>
+            </div>
+        </div>
+        <h3 class="h3 text-center fixed bottom-13 right-5 text-red-400">Fixed & Scroll Smooth</h3>
+        <a href="#" class="w-10 h-10 bg-green-200 rounded-[100%] cursor-pointer flex fixed bottom-5 right-5">
+            <span class="m-auto">🔝</span>
+        </a>
+        <h3 class="h3 text-center">Konsep Columns Milik Tailwind</h3>
+        <div class="container mx-auto border rounded-xl shadow-xl p-10 columns-3 gap-3">
+            <img src="gmbr/hero.jpg" class="mb-3">
+            <img src="gmbr/hero.jpg" class="mb-3">
+            <img src="gmbr/hero.jpg" class="mb-3">
+            <img src="gmbr/hero.jpg" class="mb-3">
+            <img src="gmbr/hero.jpg" class="mb-3">
+            <img src="gmbr/hero.jpg" class="mb-3">
+        </div>
+    </body>
+    <script>
+        tutup.addEventListener("click",()=>{
+            wadah.classList.add("hidden");
+        });
+    </script>
+</html>

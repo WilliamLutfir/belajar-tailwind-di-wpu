@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Basic Utility 2</title>
+        <script src="tailwind/index.global.js" defer></script>
+        <style type="text/tailwindcss">
+        .h1{
+            @apply font-bold mb-5 text-4xl;
+        }  
+        .h2{
+            @apply font-bold mb-2 text-3xl;
+        }
+        .listDisc{
+            @apply list-inside list-disc mb-2;
+        }  
+        .listCircle{
+            @apply list-inside list-[circle] ml-6;
+        }
+        .p{
+            @apply mb-2 text-justify;
+        }
+        .arena{
+            @apply border-2 border-dashed bg-indigo-100;
+        }
+        </style>
+    </head>
+    <body class="m-2">
+        <h1 class="h1">Basic Utility 2</h1>
+        <h2 class="h2">background-attachment</h2>
+        <h2 class="h2 text-center">bg-fixed</h2>
+        <div class="max-w-xl h-96 bg-[#bada55] mx-auto bg-[url(gmbr/hero.jpg)] bg-cover overflow-y-scroll bg-fixed">
+            <p class="text-justify text-white p-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam at facilis blanditiis aperiam debitis voluptates neque, repudiandae ipsa, ab illum vel asperiores soluta quibusdam sint nulla ex, expedita consequuntur aliquid laboriosam? Quis dolor quidem magnam odit quisquam velit repudiandae. Fugit reprehenderit, corporis, consequuntur dolores aliquam ipsam, cupiditate deleniti vel consequatur unde suscipit porro ea! Magnam, voluptates ab dolores laboriosam maxime voluptatibus error possimus eligendi quae fuga eos praesentium alias dignissimos enim iure asperiores sapiente aliquam reiciendis, nam vero! Illum suscipit nam dolores esse similique deleniti unde doloremque ut sequi facere consequatur ullam amet nostrum, quia rem nulla eaque iusto nisi dolorum atque cum voluptas quas nesciunt. Perferendis odit soluta, in sapiente, accusamus inventore sint quibusdam expedita ea voluptatibus rerum neque minus aliquid amet architecto illo delectus doloremque quisquam aliquam harum distinctio excepturi, nam minima dicta! Magni commodi odio soluta esse assumenda nemo voluptates ea tempora minus, obcaecati cum tempore sed ratione eum distinctio libero modi inventore tenetur, nihil repellendus dignissimos. Quisquam fugiat repellat nihil cupiditate ex! Ratione reiciendis, eum quibusdam aut ab, est magnam, ducimus hic molestiae nemo consequuntur optio illo distinctio quasi? Exercitationem ipsam tenetur eligendi veritatis non quaerat ab placeat laboriosam sunt. Tempore eligendi placeat similique ipsum dolorem.</p>
+        </div>
+        <h2 class="h2 text-center">bg-local</h2>
+        <div class="max-w-xl h-96 bg-[#bada55] mx-auto bg-[url(gmbr/hero.jpg)] bg-cover overflow-y-scroll bg-local">
+            <p class="text-justify text-white p-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam at facilis blanditiis aperiam debitis voluptates neque, repudiandae ipsa, ab illum vel asperiores soluta quibusdam sint nulla ex, expedita consequuntur aliquid laboriosam? Quis dolor quidem magnam odit quisquam velit repudiandae. Fugit reprehenderit, corporis, consequuntur dolores aliquam ipsam, cupiditate deleniti vel consequatur unde suscipit porro ea! Magnam, voluptates ab dolores laboriosam maxime voluptatibus error possimus eligendi quae fuga eos praesentium alias dignissimos enim iure asperiores sapiente aliquam reiciendis, nam vero! Illum suscipit nam dolores esse similique deleniti unde doloremque ut sequi facere consequatur ullam amet nostrum, quia rem nulla eaque iusto nisi dolorum atque cum voluptas quas nesciunt. Perferendis odit soluta, in sapiente, accusamus inventore sint quibusdam expedita ea voluptatibus rerum neque minus aliquid amet architecto illo delectus doloremque quisquam aliquam harum distinctio excepturi, nam minima dicta! Magni commodi odio soluta esse assumenda nemo voluptates ea tempora minus, obcaecati cum tempore sed ratione eum distinctio libero modi inventore tenetur, nihil repellendus dignissimos. Quisquam fugiat repellat nihil cupiditate ex! Ratione reiciendis, eum quibusdam aut ab, est magnam, ducimus hic molestiae nemo consequuntur optio illo distinctio quasi? Exercitationem ipsam tenetur eligendi veritatis non quaerat ab placeat laboriosam sunt. Tempore eligendi placeat similique ipsum dolorem.</p>
+        </div>
+        <h2 class="h2 text-center">bg-scroll</h2>
+        <div class="max-w-xl h-96 bg-[#bada55] mx-auto bg-[url(gmbr/hero.jpg)] bg-cover overflow-y-scroll bg-scroll">
+            <p class="text-justify text-white p-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam at facilis blanditiis aperiam debitis voluptates neque, repudiandae ipsa, ab illum vel asperiores soluta quibusdam sint nulla ex, expedita consequuntur aliquid laboriosam? Quis dolor quidem magnam odit quisquam velit repudiandae. Fugit reprehenderit, corporis, consequuntur dolores aliquam ipsam, cupiditate deleniti vel consequatur unde suscipit porro ea! Magnam, voluptates ab dolores laboriosam maxime voluptatibus error possimus eligendi quae fuga eos praesentium alias dignissimos enim iure asperiores sapiente aliquam reiciendis, nam vero! Illum suscipit nam dolores esse similique deleniti unde doloremque ut sequi facere consequatur ullam amet nostrum, quia rem nulla eaque iusto nisi dolorum atque cum voluptas quas nesciunt. Perferendis odit soluta, in sapiente, accusamus inventore sint quibusdam expedita ea voluptatibus rerum neque minus aliquid amet architecto illo delectus doloremque quisquam aliquam harum distinctio excepturi, nam minima dicta! Magni commodi odio soluta esse assumenda nemo voluptates ea tempora minus, obcaecati cum tempore sed ratione eum distinctio libero modi inventore tenetur, nihil repellendus dignissimos. Quisquam fugiat repellat nihil cupiditate ex! Ratione reiciendis, eum quibusdam aut ab, est magnam, ducimus hic molestiae nemo consequuntur optio illo distinctio quasi? Exercitationem ipsam tenetur eligendi veritatis non quaerat ab placeat laboriosam sunt. Tempore eligendi placeat similique ipsum dolorem.</p>
+        </div>
+        <h2 class="h2">background-size</h2>
+        <h2 class="h2 text-center">bg-auto</h2>
+        <div class="max-w-xl mx-auto h-96 bg-slate-300 bg-[url(gmbr/hero.jpg)] bg-auto"></div>
+        <h2 class="h2 text-center">bg-cover</h2>
+        <div class="max-w-xl mx-auto h-96 bg-slate-300 bg-[url(gmbr/hero.jpg)] bg-cover"></div>
+        <h2 class="h2 text-center">bg-contain</h2>
+        <div class="max-w-xl mx-auto h-96 bg-slate-300 bg-[url(gmbr/hero.jpg)] bg-contain bg-no-repeat"></div>
+        <h2 class="h2 text-center">bg-[value]</h2>
+        <div class="max-w-xl mx-auto h-96 bg-slate-300 bg-[url(gmbr/hero.jpg)] bg-size-[100%_100%]"></div>
+        <h2 class="h2">background-position</h2>
+        <h2 class="h2 text-center">bg-center</h2>
+        <div class="max-w-xl mx-auto h-96 bg-slate-300 bg-[url(gmbr/hero.jpg)] bg-contain bg-no-repeat bg-center"></div>
+        <h2 class="h2">border-radius</h2>
+        <h2 class="h2 text-center">rounded-xl</h2>
+        <div class="max-w-xl mx-auto h-96 bg-slate-300 bg-[url(gmbr/hero.jpg)] bg-size-[100%_100%] rounded-xl"></div>
+        <h2 class="h2 text-center">rounded-full</h2>
+        <div class="max-w-xl mx-auto w-96 h-96 bg-slate-300 bg-[url(gmbr/hero.jpg)] bg-size-[100%_100%] rounded-full"></div>
+        <h2 class="h2 text-center">rounded-tl-4xl | rounded-br-4xl</h2>
+        <div class="max-w-xl mx-auto h-96 bg-slate-300 bg-[url(gmbr/hero.jpg)] bg-size-[100%_100%] rounded-tl-4xl rounded-br-4xl"></div>
+        <h2 class="h2">border-width</h2>
+        <h2 class="h2 text-center">border-8</h2>
+        <div class="max-w-xl mx-auto h-96 bg-slate-300 bg-[url(gmbr/hero.jpg)] bg-size-[100%_100%] border-8"></div><br>
+        <h2 class="h2 text-center">divide-x-4</h2>
+        <div class="grid grid-cols-3 w-96 mx-auto divide-x-4 divide-indigo-500 text-center border-dotted border-2">
+            <div class="p-2">01</div>
+            <div class="p-2">02</div>
+            <div class="p-2">03</div>
+        </div><br>
+        <h2 class="h2">border-color</h2>
+        <h2 class="h2 text-center">border-[value]</h2>
+        <div class="max-w-xl mx-auto h-96 bg-slate-300 bg-[url(gmbr/hero.jpg)] bg-size-[100%_100%] border-8 border-[lightgreen]"></div>
+        <h2 class="h2">border-style</h2>
+        <h2 class="h2 text-center">border-dashed</h2>
+        <div class="max-w-xl mx-auto h-96 bg-slate-300 bg-[url(gmbr/hero.jpg)] bg-size-[100%_100%] bg-no-repeat border-8 border-[red] border-dashed"></div>
+        <h2 class="h2">outline-width (utk membuat efek jika sdg fokus ke suatu elemen)</h2>
+        <h2 class="h2 text-center">outline-2 & outline-offset-2</h2>
+        <div class="max-w-xl mx-auto h-96 bg-slate-300 bg-[url(gmbr/hero.jpg)] bg-size-[100%_100%] border-8 border-[lightgreen] outline-2 outline-offset-2"></div>
+        <h2 class="h2">box-shadow</h2>
+        <h2 class="h2 text-center">shadow-xl/30 & shadow-teal-300</h2>
+        <div class="max-w-xl mx-auto h-96 bg-slate-300 bg-[url(gmbr/hero.jpg)] bg-size-[100%_100%] border-8 border-[gold] shadow-xl/30 shadow-teal-300"></div>
+        <h2 class="font-bold text-3xl text-center mb-6">ring-4</h2>
+        <div class="max-w-xl mx-auto h-96 bg-slate-300 bg-[url(gmbr/hero.jpg)] bg-size-[100%_100%] border-8 border-[lightgreen] outline-8 outline-blue-400 outline-offset-8 ring-4"></div><br>
+        <h2 class="font-bold text-3xl text-center mb-6">inset-ring-4</h2>
+        <div class="max-w-xl mx-auto h-96 bg-slate-300 bg-[url(gmbr/hero.jpg)] bg-size-[100%_100%] border-8 border-[lightgreen] outline-8 outline-blue-400 outline-offset-8 inset-ring-4"></div><br>
+        <h2 class="h2">opacity</h2>
+        <h2 class="font-bold text-3xl text-center mb-6">opacity-55</h2>
+        <div class="max-w-xl mx-auto h-96 bg-slate-300 bg-[url(gmbr/hero.jpg)] bg-size-[100%_100%] border-8 border-[lightgreen] outline-8 outline-blue-400 outline-offset-8 inset-ring-4 opacity-55"></div><br>
+        <h2 class="h2">mix-blend-mode</h2>
+        <p class="p">Utility untuk mengontrol bagaimana suatu elemen harus menyatu dengan latar belakang.</p>
+        <h2 class="h2 text-center">mix-blend-multiply</h2>
+        <div class="max-w-xl mx-auto h-96 bg-slate-300 bg-[url(gmbr/hero.jpg)] bg-contain bg-no-repeat bg-center rounded-xl overflow-hidden border-8">
+            <div class="w-full h-full bg-blue-300 mix-blend-multiply"></div>
+        </div>
+        <h2 class="h2 text-center">mix-blend-screen</h2>
+        <div class="max-w-xl mx-auto h-96 bg-slate-300 bg-[url(gmbr/hero.jpg)] bg-contain bg-no-repeat bg-center rounded-xl overflow-hidden border-8">
+            <div class="w-full h-full bg-blue-300 mix-blend-screen"></div>
+        </div>
+        <h2 class="h2 text-center">mix-blend-overlay</h2>
+        <div class="max-w-xl mx-auto h-96 bg-slate-300 bg-[url(gmbr/hero.jpg)] bg-contain bg-no-repeat bg-center rounded-xl overflow-hidden border-8">
+            <div class="w-full h-full bg-blue-300 mix-blend-overlay"></div>
+        </div>
+        <h2 class="h2 text-center">mix-blend-darken</h2>
+        <div class="max-w-xl mx-auto h-96 bg-slate-300 bg-[url(gmbr/hero.jpg)] bg-contain bg-no-repeat bg-center rounded-xl overflow-hidden border-8">
+            <div class="w-full h-full bg-blue-300 mix-blend-darken"></div>
+        </div>
+        <h2 class="h2 text-center">mix-blend-lighten</h2>
+        <div class="max-w-xl mx-auto h-96 bg-slate-300 bg-[url(gmbr/hero.jpg)] bg-contain bg-no-repeat bg-center rounded-xl overflow-hidden border-8">
+            <div class="w-full h-full bg-blue-300 mix-blend-lighten"></div>
+        </div>
+        <h2 class="h2 text-center">mix-blend-color-burn</h2>
+        <div class="max-w-xl mx-auto h-96 bg-slate-300 bg-[url(gmbr/hero.jpg)] bg-contain bg-no-repeat bg-center rounded-xl overflow-hidden border-8">
+            <div class="w-full h-full bg-blue-300 mix-blend-color-burn"></div>
+        </div>
+        <h2 class="h2">background-blend-mode</h2>
+        <p class="p">Utility untuk mengontrol bagaimana gambar latar belakang elemen harus menyatu dengan warna latar belakangnya.</p>
+        <h2 class="h2 text-center">bg-blend-multiply</h2>
+        <div class="max-w-xl mx-auto h-96 bg-red-300 bg-[url(gmbr/hero.jpg)] bg-contain bg-no-repeat bg-size-[100%_100%] rounded-xl overflow-hidden border-8 bg-blend-multiply"></div>
+        <h2 class="h2 text-center">bg-blend-screen</h2>
+        <div class="max-w-xl mx-auto h-96 bg-red-300 bg-[url(gmbr/hero.jpg)] bg-contain bg-no-repeat bg-size-[100%_100%] rounded-xl overflow-hidden border-8 bg-blend-screen"></div>
+        <h2 class="h2 text-center">bg-blend-overlay</h2>
+        <div class="max-w-xl mx-auto h-96 bg-red-300 bg-[url(gmbr/hero.jpg)] bg-contain bg-no-repeat bg-size-[100%_100%] rounded-xl overflow-hidden border-8 bg-blend-overlay"></div>
+        <h2 class="h2 text-center">bg-blend-darken</h2>
+        <div class="max-w-xl mx-auto h-96 bg-red-300 bg-[url(gmbr/hero.jpg)] bg-contain bg-no-repeat bg-size-[100%_100%] rounded-xl overflow-hidden border-8 bg-blend-darken"></div>
+        <h2 class="h2 text-center">bg-blend-hard-light</h2>
+        <div class="max-w-xl mx-auto h-96 bg-red-300 bg-[url(gmbr/hero.jpg)] bg-contain bg-no-repeat bg-size-[100%_100%] rounded-xl overflow-hidden border-8 bg-blend-hard-light"></div>
+        <h2 class="h2 text-center">background-blend-mode + mix-blend-mode</h2>
+        <div class="max-w-xl mx-auto h-96 bg-red-300 bg-[url(gmbr/hero.jpg)] bg-contain bg-no-repeat bg-size-[100%_100%] rounded-xl overflow-hidden border-8 bg-blend-multiply">
+            <div class="w-full h-full bg-blue-300 mix-blend-multiply"></div>
+        </div>
+        <h2 class="h2">filter</h2>
+        <h2 class="h2 text-center">blur-sm</h2>
+        <div class="max-w-xl mx-auto h-96 bg-red-300 bg-[url(gmbr/hero.jpg)] bg-contain bg-no-repeat bg-size-[100%_100%] rounded-xl border-8 blur-sm hover:blur-none"></div>
+        <h2 class="h2 text-center">blur-[value]</h2>
+        <div class="max-w-xl mx-auto h-96 bg-red-300 bg-[url(gmbr/hero.jpg)] bg-contain bg-no-repeat bg-size-[100%_100%] rounded-xl border-8 blur-[2px] hover:blur-none"></div>
+        <h2 class="h2 text-center">brightness-125</h2>
+        <div class="max-w-xl mx-auto h-96 bg-red-300 bg-[url(gmbr/hero.jpg)] bg-contain bg-no-repeat bg-size-[100%_100%] rounded-xl border-8 brightness-125"></div>
+        <h2 class="h2">backdrop-filter</h2>
+        <h2 class="h2 text-center">  backdrop-blur-md & bg-white/30 (efek glassmorphism)</h2>
+        <div class="max-w-xl mx-auto h-96 bg-red-300 bg-[url(gmbr/hero.jpg)] bg-contain bg-no-repeat bg-size-[100%_100%] rounded-xl border-8 flex">
+            <div class="w-[75%] h-[75%] m-auto bg-white/30 backdrop-blur-md"></div>
+        </div>
+        <h2 class="h2 text-center">backdrop-grayscale & bg-white/30</h2>
+        <div class="max-w-xl mx-auto h-96 bg-red-300 bg-[url(gmbr/hero.jpg)] bg-contain bg-no-repeat bg-size-[100%_100%] rounded-xl border-8 flex">
+            <div class="w-[75%] h-[75%] m-auto backdrop-grayscale bg-white/30"></div>
+        </div>
+    </body>
+</html>

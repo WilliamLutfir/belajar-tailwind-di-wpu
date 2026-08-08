@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Flexbox</title>
+        <script src="tailwind/index.global.js"></script>
+        <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
+        <style type="text/tailwindcss">
+            .h1{
+                @apply font-bold mb-5 text-4xl;
+            }  
+            .h2{
+                @apply font-bold mb-2 text-3xl;
+            }
+            .h3{
+                @apply font-bold mb-2 text-2xl;
+            }
+            .listDisc{
+                @apply list-inside list-disc mb-2;
+            }  
+            .listCircle{
+                @apply list-inside list-[circle] ml-6;
+            }
+            .p{
+                @apply mb-2 text-justify;
+            }
+            .arena{
+                @apply border-2 border-dashed bg-indigo-100;
+            }
+        </style>
+    </head>
+    <body class="m-2">
+        <h1 class="h1">Flexbox</h1>
+        <div class="lg:overflow-hidden mb-2 container max-w-md sm:max-w-xl md:max-w-5xl mx-auto px-6 rounded-xl sm:bg-green-200 md:bg-red-300 lg:bg-blue-300 xl:bg-yellow-300 lg:flex lg:max-w-full lg:p-0">
+            <div class="lg:p-12 lg:flex-1">
+                <h1 class="font-bold mb-5 text-4xl text-slate-800 sm:text-5xl md:text-6xl">William <span class="text-green-500">Lutfi</span>r</h1>
+                <img class="mb-2 sm:mt-7 rounded-xl shadow-xl sm:h-64 sm:w-full sm:object-cover sm:object-bottom md:object-center lg:hidden" src="gmbr/hero.jpg" alt="hero.jpg">
+                <h2 class="font-bold mb-2 text-3xl sm:mt-8 sm:text-4xl text-slate-800">Mari Belajar Tailwind</h2>
+                <p class="p text-slate-600 sm:mt-4 sm:text-xl">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Pariatur nihil, earum amet natus praesentium deleniti necessitatibus tempora, eveniet beatae officiis quibusdam atque eius modi ab laboriosam? Quia deserunt perspiciatis ea! Nesciunt repudiandae maiores dicta eius assumenda in saepe voluptatibus ex!</p>
+                <a href="#" class="inline-block mb-5 px-3 py-2 bg-green-400 text-white rounded-lg shadow-lg uppercase font-semibold tracking-wider text-sm sm:mt-6 sm:text-base">Follow Saya</a>
+            </div>
+            <div class="hidden lg:flex lg:w-1/2">
+                <img class="object-cover rounded-l-full" src="gmbr/hero.jpg" alt="hero.jpg">
+            </div>
+        </div>
+        <h1 class="h1 text-center text-slate-700">Galeri Ku</h1>
+        <div class="container mx-auto px-6 sm:flex sm:flex-wrap sm:gap-6 sm:justify-evenly">
+            <div class="bg-white overflow-hidden rounded-xl shadow-lg mb-10 sm:w-64 sm:mb-0 md:w-80 lg:w-72">
+                <img class="w-full" src="gmbr/hero.jpg" alt="hero.jpg">
+                <div class="px-6 py-4">
+                    <h3 class="h3 text-slate-700">Judul Gambar</h3>
+                    <p class="p text-sm text-slate-600">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae, veritatis.</p>
+                </div>
+            </div>
+            <div class="bg-white overflow-hidden rounded-xl shadow-lg mb-10 sm:w-64 sm:mb-0 md:w-80 lg:w-72">
+                <img class="w-full" src="gmbr/hero.jpg" alt="hero.jpg">
+                <div class="px-6 py-4">
+                    <h3 class="h3 text-slate-700">Judul Gambar</h3>
+                    <p class="p text-sm text-slate-600">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae, veritatis.</p>
+                </div>
+            </div>
+            <div class="bg-white overflow-hidden rounded-xl shadow-lg mb-10 sm:w-64 sm:mb-0 md:w-80 lg:w-72">
+                <img class="w-full" src="gmbr/hero.jpg" alt="hero.jpg">
+                <div class="px-6 py-4">
+                    <h3 class="h3 text-slate-700">Judul Gambar</h3>
+                    <p class="p text-sm text-slate-600">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae, veritatis.</p>
+                </div>
+            </div>
+            <div class="bg-white overflow-hidden rounded-xl shadow-lg mb-10 sm:w-64 sm:mb-0 md:w-80 lg:w-72">
+                <img class="w-full" src="gmbr/hero.jpg" alt="hero.jpg">
+                <div class="px-6 py-4">
+                    <h3 class="h3 text-slate-700">Judul Gambar</h3>
+                    <p class="p text-sm text-slate-600">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae, veritatis.</p>
+                </div>
+            </div>
+            <div class="bg-white overflow-hidden rounded-xl shadow-lg mb-10 sm:w-64 sm:mb-0 md:w-80 lg:w-72">
+                <img class="w-full" src="gmbr/hero.jpg" alt="hero.jpg">
+                <div class="px-6 py-4">
+                    <h3 class="h3 text-slate-700">Judul Gambar</h3>
+                    <p class="p text-sm text-slate-600">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae, veritatis.</p>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

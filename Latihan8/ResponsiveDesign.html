@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Responsive Design</title>
+        <script src="tailwind/index.global.js"></script>
+        <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
+        <style type="text/tailwindcss">
+            .h1{
+                @apply font-bold mb-5 text-4xl;
+            }  
+            .h2{
+                @apply font-bold mb-2 text-3xl;
+            }
+            .h3{
+                @apply font-bold mb-2 text-2xl;
+            }
+            .listDisc{
+                @apply list-inside list-disc mb-2;
+            }  
+            .listCircle{
+                @apply list-inside list-[circle] ml-6;
+            }
+            .p{
+                @apply mb-2 text-justify;
+            }
+            .arena{
+                @apply border-2 border-dashed bg-indigo-100;
+            }
+        </style>
+    </head>
+    <body class="m-2">
+        <h1 class="h1">Responsive Design</h1>
+        <h2 class="h2">Breakpoint</h2>
+        <div class="container max-w-md sm:max-w-xl md:max-w-5xl mx-auto px-6 rounded-xl sm:bg-green-200 md:bg-red-300 lg:bg-blue-300 xl:bg-yellow-300">
+            <h1 class="font-bold mb-5 text-4xl text-slate-800 sm:text-5xl md:text-6xl">William <span class="text-green-500">Lutfi</span>r</h1>
+            <img class="mb-2 sm:mt-7 rounded-xl shadow-xl sm:h-64 sm:w-full sm:object-cover sm:object-bottom md:object-center" src="gmbr/hero.jpg" alt="hero.jpg">
+            <h2 class="font-bold mb-2 text-3xl sm:mt-8 sm:text-4xl text-slate-800">Mari Belajar Tailwind</h2>
+            <p class="p text-slate-600 sm:mt-4 sm:text-xl">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Pariatur nihil, earum amet natus praesentium deleniti necessitatibus tempora, eveniet beatae officiis quibusdam atque eius modi ab laboriosam? Quia deserunt perspiciatis ea! Nesciunt repudiandae maiores dicta eius assumenda in saepe voluptatibus ex!</p>
+            <a href="#" class="mb-5 inline-block px-3 py-2 bg-green-400 text-white rounded-lg shadow-lg uppercase font-semibold tracking-wider text-sm sm:mt-6 sm:text-base">Follow Saya</a>
+        </div>
+        <h2 class="h2">Mobile First</h2>
+        <p class="p">Secara default, tailwind menggunakn breakpoint mobile, disarankn sebaiknya mendesign halaman web utk mobile terlebih dahulu! , ketika ingin ada perubahan di layar yg lebih besar, maka diubah ke masing2 breakpoint yg ada.</p>
+        <p class="p">Jika menambahkn prefix sm, bukan berarti artinya akan diterapkn utk mobile, tetapi utk layar berukuran kecil. Maka pastikn terlebih dahulu design di layar mobile sudah bagus kelihatannya, baru diubah satu per-satu ke breakpoint yg ada.</p>
+    </body>
+</html>

@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@layer base{
+    .h1{
+        @apply font-bold mb-5 text-4xl;
+    }  
+    .h2{
+        @apply font-bold mb-2 text-3xl;
+    }
+    .h3{
+        @apply font-bold mb-2 text-2xl;
+    }
+    .listDisc{
+        @apply list-inside list-disc mb-2;
+    }  
+    .listCircle{
+        @apply list-inside list-[circle] ml-6;
+    }
+    .p{
+        @apply mb-2 text-justify;
+    }
+    .arena{
+        @apply border-2 border-dashed bg-indigo-100;
+    }
+}

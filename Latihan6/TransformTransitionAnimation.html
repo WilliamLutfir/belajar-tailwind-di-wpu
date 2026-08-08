@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Transform, Transition, Animation</title>
+        <script src="tailwind/index.global.js"></script>
+        <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
+        <style type="text/tailwindcss">
+        @theme {
+            --animate-wiggle: wiggle 0.5s ease-in-out infinite;
+            @keyframes wiggle {0%,100%{transform: rotate(-3deg);}
+                50%{transform: rotate(3deg);}
+            }
+            --animate-spin-slow: spin 3s linear infinite;
+        }
+        .h1{
+            @apply font-bold mb-5 text-4xl;
+        }  
+        .h2{
+            @apply font-bold mb-2 text-3xl;
+        }
+        .h3{
+            @apply font-bold mb-2 text-2xl;
+        }
+        .listDisc{
+            @apply list-inside list-disc mb-2;
+        }  
+        .listCircle{
+            @apply list-inside list-[circle] ml-6;
+        }
+        .p{
+            @apply mb-2 text-justify;
+        }
+        .arena{
+            @apply border-2 border-dashed bg-indigo-100;
+        }
+        .kotak{
+            @apply w-40 h-40 rounded-xl shadow-xl bg-green-500;
+            transition: translate 3s, rotate 3s 2s, background-color 0.5s 3s, border-radius 3s 3s; 
+        }
+        .arena:hover .kotak{
+            @apply bg-pink-500 rounded-[100%] rotate-[720deg] translate-x-[calc(100vw-195px)];
+        }
+        </style>
+    </head>
+    <body class="m-2">
+        <h1 class="h1">Transform, Transition, Animation</h1>
+        <h2 class="h2">Scale</h2>
+        <h3 class="h3 text-center">scale-150</h3>
+        <div class="w-40 h-40 bg-green-500 mx-auto rounded-xl shadow-xl hover:scale-150 mt-12"></div>
+        <h2 class="h2">Rotate</h2>
+        <h3 class="h3 text-center">rotate-45</h3>
+        <div class="w-40 h-40 bg-green-500 mx-auto rounded-xl shadow-xl hover:rotate-45 mt-10"></div>
+        <h2 class="h2">Translate</h2>
+        <h3 class="h3 text-center">translate-x-[value]</h3>
+        <div class="arena group">
+            <div class="w-40 h-40 bg-green-500 rounded-xl shadow-xl group-hover:translate-x-[calc(100vw-195px)]"></div>
+        </div>
+        <h2 class="h2">Transition Property</h2>
+        <div class="w-40 h-40 bg-green-500 mx-auto rounded-xl shadow-xl hover:scale-150 hover:bg-pink-500 transition"></div>
+        <div class="w-40 h-40 bg-green-500 mx-auto rounded-xl shadow-xl hover:rotate-45 hover:bg-pink-500 my-10 transition"></div>
+        <div class="arena group">
+            <div class="w-40 h-40 bg-green-500 rounded-xl shadow-xl group-hover:translate-x-[calc(100vw-195px)] group-hover:bg-pink-500 transition"></div>
+        </div>
+        <h2 class="h2">Transform Origin (letak titik putarnya)</h2>
+        <h3 class="h3 text-center">origin-top-left</h3>
+        <div class="w-40 h-40 bg-pink-500 rounded-xl hover:shadow-xl mx-auto group">
+            <div class="w-full h-full bg-green-500 rounded-xl shadow-xl group-hover:rotate-180 transition origin-top-left"></div>
+        </div>
+        <h2 class="h2">Transition Duration</h2>
+        <h3 class="h3 text-center">duration-[value]</h3>
+        <div class="w-40 h-40 bg-pink-500 rounded-xl hover:shadow-xl mx-auto group">
+            <div class="w-full h-full bg-green-500 rounded-xl shadow-xl group-hover:rotate-180 transition origin-top-left duration-[1s]"></div>
+        </div>
+        <h2 class="h2">Transition Timing Function</h2>
+        <h3 class="h3 text-center">ease-linear</h3>
+        <div class="w-40 h-40 bg-pink-500 rounded-xl hover:shadow-xl mx-auto group">
+            <div class="w-full h-full bg-green-500 rounded-xl shadow-xl group-hover:rotate-180 transition origin-top-left duration-[1s] ease-linear"></div>
+        </div>
+        <h3 class="h3 text-center">cubic-bezier</h3>
+        <div class="w-40 h-40 bg-pink-500 rounded-xl hover:shadow-xl mx-auto group">
+            <div class="w-full h-full bg-green-500 rounded-xl shadow-xl group-hover:rotate-180 transition origin-top-left duration-[1s] ease-[cubic-bezier(0.95,0.05,0.795,0.035)]"></div>
+        </div>
+        <h3 class="h3 text-center">delay</h3>
+        <div class="arena">
+            <div class="kotak"></div>
+        </div>
+        <h2 class="h2">Animation</h2>
+        <h3 class="h3 text-center">animate-spin</h3>
+        <div class="mb-12 w-40 h-40 bg-pink-500 rounded-xl shadow-xl mx-auto hover:animate-spin"></div>
+        <h3 class="h3 text-center">animate-ping</h3>
+        <div class="mb-12 w-40 h-40 bg-pink-500 rounded-[100%] shadow-xl mx-auto hover:animate-ping"></div>
+        <h3 class="h3 text-center">animate-pulse</h3>
+        <div class="mb-12 w-40 h-40 bg-pink-500 rounded-[100%] shadow-xl mx-auto hover:animate-pulse"></div>
+        <h3 class="h3 text-center">animate-bounce</h3>
+        <div class="mb-12 w-40 h-40 bg-pink-500 rounded-[100%] shadow-xl mx-auto hover:animate-bounce"></div>
+        <h3 class="h2">Custom Animation</h3>
+        <div class="mb-12 w-40 h-40 bg-pink-500 rounded-xl shadow-xl mx-auto hover:animate-spin-slow"></div>
+        <div class="mb-12 w-40 h-40 bg-pink-500 rounded-xl shadow-xl mx-auto hover:animate-wiggle"></div>
+    </body>
+</html>
